@@ -1,3 +1,12 @@
 # Solved Bugs
 
+* [Sliding player when crammed up by enemies](https://github.com/FMIProjects/TheKnight/issues/29)
+* [Room switching teleporting the player into collision blocks](https://github.com/FMIProjects/TheKnight/issues/29)
+* [Ill-placed camera bounds coordinates](https://github.com/FMIProjects/TheKnight/issues/29)
+* [Floor tiles placed as collision blocks](https://github.com/FMIProjects/TheKnight/issues/29)
+* [Hotbar tool gliches while switching the slot mid-attack](https://github.com/FMIProjects/TheKnight/pull/46/commits/0de8bcad9adf346cb9bc18d95b55d1ea1efafbe8)
+* [Hotbar UI not in accordance with the weapon in hand](https://github.com/FMIProjects/TheKnight/pull/46/commits/0de8bcad9adf346cb9bc18d95b55d1ea1efafbe8)
+
+
+
 # Unsolved Bugs
