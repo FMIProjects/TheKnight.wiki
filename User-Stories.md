@@ -35,5 +35,5 @@
 * [Save/Load System. ](https://github.com/FMIProjects/TheKnight/issues/47)
 
 # **Others:**
-* [Bug fixes.](https://github.com/FMIProjects/TheKnight/issues/29)
+* [Bug fixes.](https://github.com/FMIProjects/TheKnight/issues/29) **(Bug Fix)**
 * [Refactored Code.](https://github.com/FMIProjects/TheKnight/issues/43)
