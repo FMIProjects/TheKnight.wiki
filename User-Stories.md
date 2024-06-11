@@ -5,6 +5,8 @@
 * [Main Menu.](https://github.com/FMIProjects/TheKnight/issues/35)
 * [Pause Menu.](https://github.com/FMIProjects/TheKnight/issues/37)
 * [Procedural Map Generation.](https://github.com/FMIProjects/TheKnight/issues/49)
+* [Base Building.](https://github.com/FMIProjects/TheKnight/issues/53)
+* [Dungeon Fine Tuning.](https://github.com/FMIProjects/TheKnight/issues/56)
 
 # **Knight Component:**
 ## 1. Appearance:
